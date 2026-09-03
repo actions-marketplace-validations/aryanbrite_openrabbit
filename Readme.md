@@ -10,6 +10,7 @@
 
 <p align="center">
   <b>:copilot:</b> <a href="https://github.com/Aledon8/OpenLeukemia/pull/12"><b>See Example PR</b></a><br>
+  <b>✦</b> <a href="https://aryan.my/posts/open-rabbit"><b>Must read article on openrabbit</b></a><br>
   <sub></sub>
 </p>
 
@@ -62,7 +63,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: OpenRabbit
-        uses: aryan6673/openrabbit@main
+        uses: aryanbrite/openrabbit@main
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           llm_api_key: ${{ secrets.LLM_API_KEY }}
@@ -157,9 +158,10 @@ Licensed under the MIT license.
 
 ---
 
-![version](https://img.shields.io/badge/version-v0.7.3-orange)
+![version](https://img.shields.io/badge/version-v0.8.7-orange)
 
 <a href="https://www.producthunt.com/products/openrabbit?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-openrabbit" target="_blank" rel="noopener noreferrer"><img alt="OpenRabbit - Free, AI PR reviewer that runs entirely in GitHub Actions | Product Hunt" width="250" height="54" src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1165149&amp;theme=dark&amp;t=1781176965489"></a>
 [![Open Rabbit - GitHub Marketplace](https://cdn.hackclub.com/019eb67a-89f3-7264-aa55-c697e4c45795/download.svg)](https://github.com/marketplace/actions/open-rabbit)
 [![Featured on Awesome AI Tools](https://cdn.hackclub.com/019eb679-3515-7725-ae81-247779e87c88/download.svg)](https://github.com/eudk/awesome-ai-tools)
+
 
