@@ -1,11 +1,9 @@
-<p align="center">
-  <img src="assets/logo.png" width="128" height="128" alt="OpenRabbit icon">
-</p>
+
 
 <h1 align="center">OpenRabbit</h1>
 
 <p align="center">
-  free, open-source, self-hosted GitHub PR reviewer that replaces coderabbit.
+  free, open-source, self-hosted GitHub PR reviewer that replaces third party reviewing tools. 
 </p>
 
 <p align="center">
@@ -16,9 +14,7 @@
 
 ---
 
-<p align="center">
-  <img src="https://cdn.hackclub.com/019dd5c7-1c25-71b4-88c8-f04470b3d209/Untitled%20design%20(8)%20(1).png" alt="OpenRabbit demo" width="600">
-</p>
+
 
 <p align="center">
   <i>Thanks to the contributors and maintainers for making OpenRabbit possible.</i>
@@ -96,9 +92,7 @@ jobs:
 
 **OpenRabbit is a stand for [Open Source Ethics](https://www.openresourcelibrary.com/concepts/ethics/).**
 
-Centralized companies like **[CodeRabbit](https://www.coderabbit.ai/)** have become "blast-radius multipliers". In late 2025, a critical security vulnerability in their platform exposed [over 1 million repositories](https://kudelskisecurity.com/research/how-we-exploited-coderabbit-from-a-simple-pr-to-rce-and-write-access-on-1m-repositories) to potential [Remote Code Execution (RCE)](https://www.cloudflare.com/learning/security/what-is-remote-code-execution/) because users were forced to grant broad write access to a third-party cloud.
-
-OpenRabbit **destroys this risk** by shifting the power back to the developer. By running client-side in your own CI/CD, you maintain **total data sovereignty**. We believe you shouldn't have to trade your project's security for AI productivity.
+OpenRabbit remove risks by shifting the power back to the developer. By running client-side in your own CI/CD, you maintain **total data sovereignty**. We believe you shouldn't have to trade your project's security for AI productivity.
 
 ---
 
@@ -158,7 +152,7 @@ Licensed under the MIT license.
 
 ---
 
-![version](https://img.shields.io/badge/version-v0.8.7-orange)
+![version](https://img.shields.io/badge/version-v0.9.1-orange)
 
 <a href="https://www.producthunt.com/products/openrabbit?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-openrabbit" target="_blank" rel="noopener noreferrer"><img alt="OpenRabbit - Free, AI PR reviewer that runs entirely in GitHub Actions | Product Hunt" width="250" height="54" src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1165149&amp;theme=dark&amp;t=1781176965489"></a>
 [![Open Rabbit - GitHub Marketplace](https://cdn.hackclub.com/019eb67a-89f3-7264-aa55-c697e4c45795/download.svg)](https://github.com/marketplace/actions/open-rabbit)
